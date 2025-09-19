@@ -1,0 +1,70 @@
+/* Container principal do jogo */
+.jogo-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+/* Título do jogo */
+.jogo-titulo {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+/* Tabuleiro 3x3 */
+.tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  gap: 8px;
+  justify-content: center;
+}
+
+/* Cada célula do tabuleiro */
+.celula {
+  width: 100px;
+  height: 100px;
+  background-color: #f8f8f8;
+  border: 2px solid #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  overflow: hidden;
+  transition: background-color 0.2s ease;
+}
+
+/* Célula ocupada (não clicável) */
+.celula.ocupada {
+  cursor: not-allowed;
+  background-color: #e0e0e0;
+}
+
+/* Imagens dos jogadores */
+.player-img {
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Botão de reiniciar */
+.reiniciar {
+  margin-top: 25px;
+  padding: 10px 25px;
+  font-size: 16px;
+  background-color: #2d88ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.reiniciar:hover {
+  background-color: #1c6ed5;
+}
